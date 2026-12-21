@@ -75,84 +75,8 @@
   ]
 }
 </script>
-<style>
-body.insurance-double-coverage {
-  background: linear-gradient(180deg, #f8fafc 0%, #edf4ff 100%);
-  font-family: "Assistant", sans-serif;
-}
-body.insurance-double-coverage main { padding-top: 2.5rem; padding-bottom: 2.5rem; }
-.pension-guide-wrap { max-width: 76rem; margin: 0 auto; padding: 0 1rem; }
-.pension-grid { display: grid; gap: 1.25rem; }
-.pension-hero, .pension-section, .pension-cta-inline,
-.pension-lead-box, .pension-form-section, .pension-links-box, .pension-toc {
-  background: #fff; border: 1px solid #dbe5f2;
-  border-radius: 1.5rem; box-shadow: 0 16px 40px rgba(15,23,42,0.06);
-}
-.pension-hero {
-  padding: 1.5rem;
-  background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-main) 100%);
-  border-color: rgba(255,255,255,0.18);
-}
-.pension-hero { color: rgba(255,255,255,0.92); }
-.pension-hero h1 { color: #fff !important; }
-.pension-hero .bg-blue-50 { background: rgba(255,255,255,0.1); color: var(--gold-brand); }
-.pension-rich-text p, .pension-rich-text ul, .pension-rich-text ol { margin-bottom: 1.15rem; }
-.pension-rich-text p, .pension-rich-text li { color: #334155; line-height: 1.95; }
-.pension-rich-text h2 { font-size: clamp(1.65rem,2vw,2.2rem); color: #061a40; font-weight: 800; margin-bottom: 1rem; }
-.pension-rich-text h3 { font-size: clamp(1.2rem,1.4vw,1.45rem); color: #0f172a; font-weight: 800; margin: 1.4rem 0 0.7rem; }
-/* Override dark text from pension-rich-text inside dark hero/cta sections */
-.pension-hero p, .pension-hero li { color: rgba(255,255,255,0.92) !important; }
-.pension-hero a:not([class*="btn"]) { color: rgba(255,255,255,0.8) !important; }
-.pension-section, .pension-form-section { padding: clamp(1.3rem,3vw,2.2rem); scroll-margin-top: 7rem; }
-.pension-toc, .pension-lead-box, .pension-links-box { padding: 1.35rem; }
-.pension-toc ul, .pension-rich-text ul { list-style: disc; padding-right: 1.25rem; }
-.pension-cta-inline { padding: 1.35rem; background: linear-gradient(135deg,#0f172a 0%,#17356a 100%); color: #fff; }
-.pension-cta-inline p, .pension-cta-inline h2 { color: #fff; }
-.pension-btn-row { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-.pension-btn, .pension-btn-secondary {
-  display: inline-flex; justify-content: center; align-items: center;
-  min-height: 50px; padding: 12px 24px; border-radius: 12px;
-  font-weight: 800; text-decoration: none; border: 1px solid transparent;
-  transition: transform .2s ease, box-shadow .2s ease;
-}
-.pension-btn { background: var(--gold-brand); color: #ffffff; }
-.pension-btn--whatsapp {
-  background: linear-gradient(135deg,#19a866 0%,#128c7e 100%); color: #fff;
-  border-color: #16a34a; box-shadow: 0 10px 22px rgba(22,163,74,0.28);
-}
-.pension-btn:hover, .pension-btn--whatsapp:hover { transform: translateY(-2px); }
-.pension-links-box a, .pension-rich-text a:not(.pension-btn),
-.pension-toc a { color: #1d4ed8; font-weight: 700; text-decoration: underline; text-underline-offset:.2rem; }
-.pension-form-grid { display: grid; gap: 0.9rem; }
-.pension-form-grid .full-span { grid-column: 1/-1; }
-.pension-form-section input, .pension-form-section textarea {
-  width: 100%; padding: 0.95rem 1rem; background: #f8fafc;
-  border: 1px solid #cbd5e1; border-radius: 1rem; color: #0f172a;
-  font-weight: 700; text-align: right;
-}
-.pension-form-section textarea { min-height: 130px; resize: vertical; }
-.pension-success { display:none; color:#166534; font-weight:700; }
-.pension-error { display:none; color:#b91c1c; font-weight:700; }
-@media (min-width: 768px) {
-  body.insurance-double-coverage main { padding-top: 3.5rem; padding-bottom: 3.5rem; }
-  .pension-form-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-}
-@media (max-width: 1023px) {
-  #mobileMenu.lg\:hidden { display: none; }
-  #mobileMenu:not(.hidden) { display: block; }
-}
-@media (min-width: 1024px) {
-  .pension-grid { grid-template-columns: minmax(0,2.1fr) minmax(280px,0.9fr); align-items: start; }
-  .pension-sidebar { position: sticky; top: 7rem; }
-}
-@media (max-width: 767px) {
-  .pension-btn, .pension-btn-secondary { width: 100%; }
-}
-</style>
 <script src="/js/consent-ga.js?v=20261221-events"></script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700;800&family=Noto+Sans:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="/theme-tokens.css?v=20261221-uniform">
-<link rel="stylesheet" href="/style.css?v=20261221-uniform">
-<link rel="stylesheet" href="/design-polish.css?v=20261221-hero-template">
+<link rel="stylesheet" href="/site.css?v=20261221-onecss">
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#0b1b3b">
 <link rel="apple-touch-icon" href="/assets/icon-192.png">
@@ -348,7 +272,7 @@ body.insurance-double-coverage main { padding-top: 2.5rem; padding-bottom: 2.5re
       <section class="pension-lead-box">
         <h2 class="text-2xl font-black text-blue-950 mb-3">יש שאלה?</h2>
         <p class="text-slate-700">יובל ויינזוף - סוכן ביטוח ופנסיה. אפשר לפנות ישירות.</p>
-        <div class="pension-btn-row" style="margin-top:1rem">
+        <div class="pension-btn-row u-mt-1">
           <a href="https://wa.me/972524520222" target="_blank" rel="noopener noreferrer" class="pension-btn pension-btn--whatsapp">WhatsApp</a>
         </div>
       </section>

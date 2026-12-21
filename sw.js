@@ -1,6 +1,6 @@
 // Vainzof service worker: network-first so content updates are never blocked.
 // The cache is only a fallback for offline or failed requests.
-var CACHE = 'vainzof-v1';
+var CACHE = 'vainzof-v2';
 
 self.addEventListener('install', function () {
   self.skipWaiting();
