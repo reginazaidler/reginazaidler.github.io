@@ -96,9 +96,9 @@
 - טסים לתאילנד? מה ביטוח הנסיעות שלכם לא מכסה - ואיך לא להיתקע שם בלי הגנה: https://vainzof.co.il/travel-insurance-thailand.html
 - סרטוני ביטוח ופנסיה | יובל ויינזוף: https://vainzof.co.il/media.html
 - אסותא רמת החייל: האם ביטוח הבריאות שלכם באמת מכסה טיפול שם?: https://vainzof.co.il/assuta-ramat-hachayal-health-insurance-coverage.html
-- מדיניות פרטיות | יובל ויינזוף: https://vainzof.co.il/privacy-policy.html
+- מדיניות פרטיות | יובל ויינזוף: https://vainzof.co.il/privacy.html
 - טסים לחו"ל? כך תדעו אם ביטוח הנסיעות שלכם באמת מכסה אתכם: https://vainzof.co.il/travel-insurance-what-does-it-cover.html
-- האם אתם משלמים יותר מדי על ביטוחים?: https://vainzof.co.il/are-you-overpaying-insurance
+- האם אתם משלמים יותר מדי על ביטוחים?: https://vainzof.co.il/how-to-save-on-insurance.html
 - דמי ניהול פנסיה ממוצעים בישראל - מה סביר?: https://vainzof.co.il/average-pension-fees-israel
 - מה ההבדל בין ביטוח מבנה לביטוח תכולה? | יובל ויינזוף: https://vainzof.co.il/building-vs-contents-insurance.html
 - כפל ביטוחים - זיהוי וסדר בתיק הביטוח: https://vainzof.co.il/check-insurance-policies.html
@@ -118,7 +118,7 @@
 - איך להוזיל ביטוח רכב? | יובל ויינזוף: https://vainzof.co.il/how-to-lower-car-insurance.html
 - איך לבקש מקרן הפנסיה הפחתה בדמי הניהול + איך להוריד דמי ניהול פנסיה: https://vainzof.co.il/how-to-lower-pension-fees
 - איך לחסוך בביטוח בלי לפגוע בכיסוי חשוב: https://vainzof.co.il/how-to-save-on-insurance.html
-- ביטוח אובדן הכנסות: מה בודקים לפני רכישה: https://vainzof.co.il/income-loss-insurance.html
+- ביטוח אובדן הכנסות: מה בודקים לפני רכישה: https://vainzof.co.il/loss-of-income.html
 - בדיקת תיק ביטוח מקצועית - מדריך מלא: https://vainzof.co.il/insurance-review
 - כמה עולה ביטוח חיים? מחירים ב-2026: https://vainzof.co.il/life-insurance-cost
 - ביטוח חיים למשכנתא: מחיר, השוואה ומה חובה לבדוק: https://vainzof.co.il/life-insurance-mortgage.html
@@ -129,15 +129,15 @@
 - ביטוח משכנתא - מחיר ואיך לבחור נכון: https://vainzof.co.il/mortgage-insurance.html
 - לקחתם משכנתא? מה לבדוק בביטוח ובפנסיה: https://vainzof.co.il/mortgage-life-checklist.html
 - ביטוח משכנתא אונליין: השוואה מהירה ונכונה: https://vainzof.co.il/online-mortgage-insurance.html
-- איך עושים סדר בביטוחים - מדריך מקצועי: https://vainzof.co.il/organize-insurance
+- איך עושים סדר בביטוחים - מדריך מקצועי: https://vainzof.co.il/insurance-review/
 - דמי ניהול בפנסיה - הסבר מלא וסכומים: https://vainzof.co.il/pension-management-fees-explained
 - קריאת דוח הפנסיה השנתי - מדריך מעשי: https://vainzof.co.il/pension-report-guide.html
 - הכנה לפגישה שנתית על פנסיה וביטוחים: https://vainzof.co.il/preparing-annual-insurance-review.html
-- כמה עולה ביטוח בריאות פרטי? מדריך: https://vainzof.co.il/private-health-insurance-cost
+- כמה עולה ביטוח בריאות פרטי? מדריך: https://vainzof.co.il/health-insurance.html
 - ביטוח פרטי מול קופת חולים - מדריך השוואה: https://vainzof.co.il/private-vs-hmo-insurance
 - ביטוח דירה שכורה - מי צריך לשלם? | יובל ויינזוף: https://vainzof.co.il/rented-apartment-insurance-who-pays.html
 - חוות דעת והמלצות על יובל ויינזוף | סוכן ביטוח ופנסיה: https://vainzof.co.il/reviews.html
-- השוואת ביטוח ריסק: כך בודקים נכון פוליסה: https://vainzof.co.il/risk-insurance-comparison.html
+- השוואת ביטוח ריסק: כך בודקים נכון פוליסה: https://vainzof.co.il/life-insurance.html
 - Как проверить, не слишком ли высокие комиссии в пенсии | Юваль Вайнзоф: https://vainzof.co.il/ru/how-to-check-pension-fees.html
 - Ипотечное страхование в Израиле: банк или агент | Юваль Вайнзоф: https://vainzof.co.il/ru/ipotechnoe-strahovanie-v-izraile.html
 - Купили новую Honda? Проверьте, что все страховки работают на вас: https://vainzof.co.il/ru/novaya-mashina-proverka-strahovok.html

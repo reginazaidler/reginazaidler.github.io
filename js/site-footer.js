@@ -42,6 +42,7 @@ const isRuPage = window.location.pathname.indexOf('/ru/') === 0;
 
       <nav class="site-footer__nav" aria-label="קישורים שימושיים">
         <a href="/about.html">אודות</a>
+        <a href="/reviews.html">המלצות</a>
         <a href="/services.html">פנסיה וביטוחים</a>
         <a href="/articles.html">מאמרים</a>
         <a href="/faq.html">שאלות ותשובות</a>
@@ -82,6 +83,7 @@ const isRuPage = window.location.pathname.indexOf('/ru/') === 0;
     });
     const links = [
       ['/ru/about.html', 'Обо мне'],
+      ['/reviews.html', 'Отзывы'],
       ['/ru/proverka-strahovogo-portfelya.html', 'Страховки и пенсия'],
       ['/ru/articles.html', 'Статьи'],
       ['/ru/faq.html', 'Вопросы и ответы'],
