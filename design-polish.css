@@ -1,0 +1,30 @@
+/* Design polish layer — approved 2026-12-21: calm typography, one radius/shadow system, accessibility */
+:root{--gold-text:#7c5f24;--text-soft:#52657d;--shadow-card:0 4px 18px rgba(15,23,42,.07)}
+html{font-size:16px}
+body{font-family:'Assistant','Noto Sans',sans-serif;font-weight:400;color:#334155}
+p,li,td,th,dd,dt,figcaption,label,input,textarea,select{font-weight:400}
+strong,b{font-weight:700}
+h1,h2,h3,h4{font-weight:800;line-height:1.25}
+.text-white :is(h1,h2,h3,h4){color:#fff}
+h1{font-size:clamp(2rem,5vw,3.25rem)}
+h2{font-size:clamp(1.5rem,3.5vw,2.25rem)}
+h3{font-size:1.25rem}
+small,.text-sm{font-size:.875rem}
+.font-black{font-weight:800!important}
+.font-extrabold{font-weight:700!important}
+/* one radius + one shadow system */
+.home-service-card,.services-process-card,.about-compact-card,.article-card,.qa-card,.google-review-card{border-radius:1rem!important;box-shadow:var(--shadow-card)!important}
+a[class*="btn"],button[class*="btn"],.site-cta,.hero-cta,.cta-button{border-radius:.75rem!important;box-shadow:none!important}
+/* gold text on light backgrounds: accessible dark gold */
+.text-\[var\(--gold-brand\)\]:not(.text-white *){color:var(--gold-text)!important}
+.nav-link:hover,.nav-link:focus-visible{color:var(--gold-text)}
+.text-slate-400{color:#64748b!important}
+.text-slate-500{color:#52657d!important}
+/* focus + touch targets */
+:focus-visible{outline:3px solid var(--gold-text);outline-offset:2px;box-shadow:0 0 0 5px #fff;border-radius:4px}
+.language-switch{min-height:44px!important;min-width:44px!important}
+/* uniform line icons */
+.home-service-icon{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:#0f2b59;color:#d9b45c}
+.home-service-icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+@media (max-width:1023px){.site-header--simple .site-nav{display:flex!important;flex-wrap:wrap;gap:4px 14px}.site-header--simple .site-header__inner{flex-wrap:wrap;height:auto;padding:10px 0}}
