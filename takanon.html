@@ -7,7 +7,6 @@
   <meta name="description" content="תקנון ותנאי שימוש באתר vainzof.co.il - יובל ויינזוף, סוכן ביטוח ופנסיה.">
   <link rel="canonical" href="https://vainzof.co.il/takanon.html">
   <meta name="robots" content="noindex">
-  <link rel="stylesheet" href="/style.css">
   <style>
     .legal-page { max-width: 860px; margin: 0 auto; padding: 48px 24px 80px; }
     .legal-page h1 { font-size: 2rem; font-weight: 900; color: #0f172a; margin-bottom: 8px; }
@@ -23,9 +22,65 @@
     .legal-page .disclaimer-box { background: #fffbeb; border: 1px solid #fcd34d; border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
     .legal-page .disclaimer-box p { color: #92400e; font-size: 0.93rem; margin: 0; }
   </style>
-<script src="/js/consent-ga.js"></script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700;800&display=swap"><link rel="stylesheet" href="/theme-tokens.css?v=20261221-polish"><link rel="stylesheet" href="/design-polish.css?v=20261221-1"></head>
+<script src="/js/consent-ga.js?v=20261221-uniform"></script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;700;800&family=Noto+Sans:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="/theme-tokens.css?v=20261221-uniform">
+<link rel="stylesheet" href="/style.css?v=20261221-uniform">
+<link rel="stylesheet" href="/design-polish.css?v=20261221-uniform">
+</head>
 <body>
-<header class="site-header site-header--simple"><div class="container-clean site-header__inner"><a href="/index.html" class="site-brand" aria-label="חזרה לדף הבית"><img src="/assets/logo.png" alt="יובל ויינזוף" class="site-logo" width="520" height="160"></a><nav class="site-nav" aria-label="ניווט ראשי"><a href="/index.html" class="nav-link">דף הבית</a><a href="/car-insurance.html" class="nav-link">ביטוח רכב</a><a href="/home-insurance.html" class="nav-link">ביטוח דירה</a><a href="/services.html" class="nav-link">פנסיה וביטוחים</a><a href="/about.html" class="nav-link">אודות</a><a href="/ru/index.html" class="language-switch" lang="ru" hreflang="ru">RU</a></nav></div></header>
+<div id="top-anchor" class="site-topbar"><div class="container-clean site-topbar__inner">יובל ויינזוף - ביטוח, פנסיה וליווי אישי לאורך הדרך</div></div>
+<header class="site-header">
+        <div class="container-clean site-header__inner">
+            <a href="/index.html" class="site-brand" aria-label="חזרה לדף הבית">
+                <img src="/assets/logo.png" alt="" class="site-logo" loading="eager" fetchpriority="high" width="520" height="160">
+            </a>
+
+            <nav class="site-nav" aria-label="ניווט ראשי">
+                <a href="/index.html" class="nav-link">דף הבית</a>
+                <a href="/car-insurance.html" class="nav-link">ביטוח רכב</a>
+                <a href="/home-insurance.html" class="nav-link">ביטוח דירה</a>
+                <a href="/services.html" class="nav-link">פנסיה וביטוחים</a>
+                <a href="/about.html" class="nav-link">אודות</a>
+                <a href="/ru/index.html" class="language-switch" lang="ru" hreflang="ru" aria-label="עברו לאתר ברוסית">RU</a>
+                <div class="nav-dropdown">
+                    <button class="nav-dropdown__trigger" type="button">
+                        מרכז ידע
+                        <span aria-hidden="true">▾</span>
+                    </button>
+                    <div id="desktopKnowledgeMenu" class="nav-dropdown__menu" role="menu" aria-label="מרכז ידע">
+                        <a href="/articles.html" class="nav-dropdown__item" role="menuitem">מאמרים מקצועיים על פנסיה וביטוחים</a>
+                        <a href="/faq.html" class="nav-dropdown__item" role="menuitem">שאלות ותשובות</a>
+                        
+                        <a href="/media.html" class="nav-dropdown__item" role="menuitem">וידאו ומדיה</a>
+                    </div>
+                </div>
+                <a href="tel:0524520222" class="header-phone">
+                    <span>052-4520222</span>
+                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.1 15.1 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.27 11.72 11.72 0 003.7.59 1 1 0 011 1V20a1 1 0 01-1 1A18 18 0 013 4a1 1 0 011-1h3.43a1 1 0 011 1 11.72 11.72 0 00.59 3.7 1 1 0 01-.27 1.1l-2.12 2.1z"/></svg>
+                </a>
+                <button id="openContactDesktop" class="site-cta">צור קשר</button>
+            </nav>
+
+            <button id="menuBtn" class="lg:hidden p-2 text-blue-900" aria-label="פתח תפריט" aria-expanded="false" aria-controls="mobileMenu">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+            </button>
+        </div>
+
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-slate-100 py-4 px-6 space-y-4 shadow-xl absolute w-full top-full right-0 z-50" aria-label="תפריט מובייל">
+            <a href="/index.html" class="block font-bold text-blue-900 border-b pb-2">דף הבית</a>
+            <a href="/car-insurance.html" class="block font-bold text-slate-600 border-b pb-2">ביטוח רכב</a>
+            <a href="/home-insurance.html" class="block font-bold text-slate-600 border-b pb-2">ביטוח דירה</a>
+            <a href="/services.html" class="block font-bold text-slate-600 border-b pb-2">פנסיה וביטוחים</a>
+            <a href="/about.html" class="block font-bold text-slate-600 border-b pb-2">אודות</a>
+            <a href="/ru/index.html" class="block font-bold text-slate-600 border-b pb-2 mobile-language-switch" lang="ru" hreflang="ru" aria-label="עברו לאתר ברוסית">RU · Русский</a>
+            <a href="/articles.html" class="block font-bold text-slate-600 border-b pb-2">מאמרים מקצועיים על פנסיה וביטוחים</a>
+            <a href="/faq.html" class="block font-bold text-slate-600 border-b pb-2">שאלות ותשובות</a>
+            
+            <a href="/media.html" class="block font-bold text-slate-600 border-b pb-2">וידאו ומדיה</a>
+            <a href="tel:0524520222" class="block font-bold text-slate-600 border-b pb-2">התקשר עכשיו</a>
+            <button id="openContactMobile" class="mobile-contact-cta">צור קשר</button>
+        </div>
+    </header>
 
   <a href="#main-content" class="sr-focusable">דלג לתוכן המרכזי</a>
   <main id="main-content" class="legal-page">
@@ -87,8 +142,8 @@
 
     <p class="updated">עודכן לאחרונה: 19 בספטמבר 2026</p>
   </main>
-  <script src="/js/site-header.js" defer></script>
-  <script src="/js/site-footer.js" defer></script>
+  <script src="/js/site-header.js?v=20261221-uniform" defer></script>
+  <script src="/js/site-footer.js?v=20261221-uniform" defer></script>
 <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"d54754a6079b4518b62110ae85529933"}'></script><!-- End Cloudflare Web Analytics -->
-<script src="/js/whatsapp-float.js"></script></body>
+<script src="/js/whatsapp-float.js?v=20261221-uniform"></script></body>
 </html>

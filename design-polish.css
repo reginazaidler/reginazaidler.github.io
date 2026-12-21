@@ -28,3 +28,18 @@ a[class*="btn"],button[class*="btn"],.site-cta,.hero-cta,.cta-button{border-radi
 .home-service-icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 
 @media (max-width:1023px){.site-header--simple .site-nav{display:flex!important;flex-wrap:wrap;gap:4px 14px}.site-header--simple .site-header__inner{flex-wrap:wrap;height:auto;padding:10px 0}}
+
+/* Uniform design system, 2026-12-21: identical chrome on every page */
+.container-clean{width:min(1180px,100% - 40px);margin-inline:auto}
+.site-topbar{background:#07152e;color:#d9b45c;text-align:center;font-size:.875rem;font-weight:700;padding:8px 0}
+.site-header{background:#fff;border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:1000}
+.site-header__inner{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:72px}
+.site-logo{height:48px;width:auto}
+.site-nav{display:flex;align-items:center;gap:22px}
+.nav-link,.nav-dropdown__trigger{font-size:1rem;font-weight:700;color:#0f2b59;text-decoration:none;background:none;border:0;cursor:pointer;padding:8px 0}
+.nav-link-active{color:var(--gold-text);border-bottom:3px solid #d9b45c}
+main section{padding-block:clamp(2rem,5vw,4rem)}
+[class*="card"]{border-radius:1rem}
+a[class*="btn"],button[class*="btn"],.site-cta,.hero-cta,.cta-button,.mobile-contact-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:.75rem;font-weight:800;font-size:1rem;text-decoration:none}
+.site-footer{background:#07152e;color:#a8b4c8}
+@media (max-width:1023px){.site-nav{display:none}.site-header__inner{min-height:64px}}
