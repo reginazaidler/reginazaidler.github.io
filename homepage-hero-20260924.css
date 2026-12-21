@@ -10,6 +10,7 @@
   color: rgba(255, 255, 255, 0.92);
   font-size: clamp(1rem, 1.7vw, 1.2rem);
   line-height: 1.7;
+  text-wrap: balance;
 }
 
 .home-page .home-hero__actions {
