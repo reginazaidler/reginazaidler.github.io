@@ -5,7 +5,7 @@
 }
 
 .home-page .home-hero__lead {
-  max-width: 58ch;
+  max-width: none;
   margin: 0 0 24px;
   color: rgba(255, 255, 255, 0.92);
   font-size: clamp(1rem, 1.7vw, 1.2rem);
