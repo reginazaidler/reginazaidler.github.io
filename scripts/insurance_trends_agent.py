@@ -343,7 +343,7 @@ def generate_combo_idea_from_general_trend(item: TrendItem, matched: dict[str, l
         angle = "חיבור בין שוק ההון/ריבית לבין ביטוח חיים, בריאות וחיסכון ארוך טווח."
     elif "risk" in matched:
         headline = f"{topic}: איך {risk_keyword} משנה את סדר העדיפויות בביטוח דירה ומשפחה?"
-        angle = "צ'קליסט כיסויים הכרחיים למצבי חירום, ומה לבדוק לפני שמחדשים פוליסה."
+        angle = "צ׳קליסט כיסויים הכרחיים למצבי חירום, ומה לבדוק לפני שמחדשים פוליסה."
     elif "life" in matched:
         headline = f"{topic}: קניית דירה או שינוי משפחתי? אלו הביטוחים שחובה לבדוק עכשיו"
         angle = f"התאמת ביטוחי משכנתא, חיים ודירה לשלב חיים חדש סביב {life_keyword}."
