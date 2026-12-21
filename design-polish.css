@@ -1,4 +1,4 @@
-/* Design polish layer — approved 2026-12-21: calm typography, one radius/shadow system, accessibility */
+/* Design polish layer: approved 2026-12-21: calm typography, one radius/shadow system, accessibility */
 :root{--gold-text:#7c5f24;--text-soft:#52657d;--shadow-card:0 4px 18px rgba(15,23,42,.07)}
 html{font-size:16px}
 body{font-family:'Assistant','Noto Sans',sans-serif;font-weight:400;color:#334155}
