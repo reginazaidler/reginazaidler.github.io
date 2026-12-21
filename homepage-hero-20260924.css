@@ -98,3 +98,11 @@
 .home-page .home-hero__badge {
   color: #fff !important;
 }
+
+.home-page .home-hero__reassurance {
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
