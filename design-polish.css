@@ -43,3 +43,15 @@ main section{padding-block:clamp(2rem,5vw,4rem)}
 a[class*="btn"],button[class*="btn"],.site-cta,.hero-cta,.cta-button,.mobile-contact-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 24px;border-radius:.75rem;font-weight:800;font-size:1rem;text-decoration:none}
 .site-footer{background:#07152e;color:#a8b4c8}
 @media (max-width:1023px){.site-nav{display:none}.site-header__inner{min-height:64px}}
+
+/* Russian typography aligned to Hebrew scale, 2026-12-21 */
+html[lang="ru"]{--site-font:'Assistant','Noto Sans',sans-serif;font-size:16px}
+html[lang="ru"] body,html[lang="ru"] button,html[lang="ru"] input,html[lang="ru"] select,html[lang="ru"] textarea{font-family:'Assistant','Noto Sans',sans-serif;font-weight:400;line-height:1.6}
+html[lang="ru"] h1{font-size:clamp(2rem,5vw,3.25rem);line-height:1.25;font-weight:800}
+html[lang="ru"] h2{font-size:clamp(1.5rem,3.5vw,2.25rem);line-height:1.25;font-weight:800}
+html[lang="ru"] h3{font-size:1.25rem;line-height:1.25}
+html[lang="ru"] .art-h1{font-size:clamp(1.55rem,4vw,2.2rem);line-height:1.25}
+html[lang="ru"] .art-lead{font-size:1.05rem;line-height:1.7}
+html[lang="ru"] .art-body,html[lang="ru"] .art-body p{font-size:1rem;line-height:1.8}
+html[lang="ru"] .art-body h2{font-size:clamp(1.15rem,2.5vw,1.4rem)}
+html[lang="ru"] .art-body li{line-height:1.8}
