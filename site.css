@@ -1502,3 +1502,19 @@ body .pension-hero{background:linear-gradient(135deg,#07152e 0%,#0b1b3b 100%)!im
 main>section.page-cta{background:#f8fafc!important}
 
 body.travel-insurance-guide .pension-grid{grid-template-columns:1fr}
+
+/* ===== Mobile overflow fix (2026-12-21) =====
+   The uniform layer forced --page-width on every .container-clean, including
+   containers nested inside padded cards/shells (about, articles, faq, services,
+   bottom-cta). Those became wider than their card and text was cut at both edges.
+   Nested containers now fit their parent; top-level ones keep page width. */
+html,body{overflow-x:clip;max-width:100%}
+body .about-page-shell .container-clean,body .articles-page-shell .container-clean,body .faq-page-shell .container-clean,body .services-page-shell .container-clean,body .art-wrap .container-clean,body .checklist-shell .container-clean,body .seo-wrap .container-clean,body .pension-guide-wrap .container-clean,body .container-clean .container-clean,body .about-content-card .container-clean,body .articles-content-card .container-clean,body .faq-content-card .container-clean,body .services-content-card .container-clean,body .art-card .container-clean,body .bottom-cta .container-clean,body .articles-section .container-clean{width:100%!important;max-width:100%!important;margin-inline:0!important;padding-inline:0!important}
+main img,main video,main iframe,main table{max-width:100%}
+main p,main li,main h1,main h2,main h3,main a{overflow-wrap:break-word}
+main .grid>*{min-width:0}
+@media (max-width:600px){
+body .about-page .about-content-card>section:not(.home-hero),body .articles-page .articles-section{padding-inline:20px!important}
+main table{display:block;overflow-x:auto}
+}
+body .services-bottom-cta-v2 .container-clean{width:100%!important;max-width:980px!important;padding-inline:clamp(24px,5vw,44px)!important}
