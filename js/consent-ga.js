@@ -92,6 +92,34 @@
     };
   }
 
+  // Conversion events. Sent only after analytics consent is granted.
+  function track(name, params) {
+    var c = storedChoice();
+    if (!c || !c.analytics) return;
+    gtag('event', name, params || {});
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (/wa\.me\//.test(href) || /api\.whatsapp\.com/.test(href)) {
+      track('whatsapp_click', { page_path: location.pathname, link_text: (a.textContent || '').trim().slice(0, 60) });
+    } else if (/^tel:/.test(href)) {
+      track('phone_click', { page_path: location.pathname });
+    } else if (/^mailto:/.test(href)) {
+      track('email_click', { page_path: location.pathname });
+    }
+  }, true);
+
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    track('form_submit', {
+      page_path: location.pathname,
+      form_id: (f && (f.id || f.getAttribute('name'))) || ''
+    });
+  }, true);
+
   window.vainzofConsent = {
     get: storedChoice,
     setAnalytics: function (analytics) { saveChoice(analytics); applyConsent(analytics); },
