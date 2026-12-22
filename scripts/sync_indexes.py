@@ -8,6 +8,7 @@ Designed to run frequently (e.g. every 30 minutes) so new articles are indexed f
 Usage:
     python3 scripts/sync_indexes.py
     python3 scripts/sync_indexes.py --dry-run
+    python3 scripts/sync_indexes.py --no-git   # write files only; caller commits
 """
 from __future__ import annotations
 
@@ -30,6 +31,11 @@ REMOVED_PAGE_LINK_RE = re.compile(
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Sync sitemap.xml and llms.txt with all HTML pages")
     p.add_argument("--dry-run", action="store_true", help="Print changes without writing files")
+    p.add_argument(
+        "--no-git",
+        action="store_true",
+        help="Write files without committing or pushing; the caller handles git",
+    )
     return p.parse_args()
 
 
@@ -216,8 +222,11 @@ def main() -> None:
     )
 
     if (added_urls or sitemap_changed or llms_changed or removed_links) and not args.dry_run:
-        print(f"[sync] Added {len(added_urls)} new page(s) - committing...")
-        git_commit_and_push(root)
+        if args.no_git:
+            print(f"[sync] Added {len(added_urls)} new page(s) - leaving commit to caller")
+        else:
+            print(f"[sync] Added {len(added_urls)} new page(s) - committing...")
+            git_commit_and_push(root)
     elif not added_urls and not sitemap_changed and not llms_changed and not removed_links:
         print("[sync] All pages already in sitemap, nothing to do")
 
