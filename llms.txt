@@ -62,7 +62,6 @@
 - Дубли страховок: как выявить лишние ежемесячные платежи | Юваль Вайнзоф: https://vainzof.co.il/ru/duplicate-insurance-payments.html
 - ביטוח רכב: מה חשוב לבדוק לפני שבוחרים: https://vainzof.co.il/car-insurance.html
 - ביטוח דירה: מה כולל הכיסוי ולמי הוא מתאים: https://vainzof.co.il/home-insurance.html
-- ביטוח נסיעות לחו"ל: מה חשוב לבדוק לפני טיסה: https://vainzof.co.il/travel-insurance-abroad.html
 - Финансовый чек-лист для семьи: что проверять раз в год | Юваль Вайнзоф: https://vainzof.co.il/ru/family-financial-checklist.html
 - Как проверить страховой портфель: пошагово | Юваль Вайнзоф: https://vainzof.co.il/ru/kak-proverit-strahovoy-portfel.html
 - Как навести порядок в страховках | Юваль Вайнзоф: https://vainzof.co.il/ru/navesti-poryadok-v-strahovkah.html
@@ -99,7 +98,6 @@
 - מדיניות פרטיות | יובל ויינזוף: https://vainzof.co.il/privacy.html
 - טסים לחו"ל? כך תדעו אם ביטוח הנסיעות שלכם באמת מכסה אתכם: https://vainzof.co.il/travel-insurance-what-does-it-cover.html
 - האם אתם משלמים יותר מדי על ביטוחים?: https://vainzof.co.il/how-to-save-on-insurance.html
-- דמי ניהול פנסיה ממוצעים בישראל - מה סביר?: https://vainzof.co.il/average-pension-fees-israel
 - מה ההבדל בין ביטוח מבנה לביטוח תכולה? | יובל ויינזוף: https://vainzof.co.il/building-vs-contents-insurance.html
 - כפל ביטוחים - זיהוי וסדר בתיק הביטוח: https://vainzof.co.il/check-insurance-policies.html
 - חיסכון לילדים: מה לבדוק בחיסכון לכל ילד | יובל ויינזוף: https://vainzof.co.il/child-savings.html
@@ -116,7 +114,6 @@
 - איך להשוות ביטוח דירה? | יובל ויינזוף: https://vainzof.co.il/how-to-compare-home-insurance.html
 - איך משקיעים במדד תל אביב 35 (מדד 35) בצורה פשוטה: https://vainzof.co.il/how-to-invest-in-tel-aviv-35-index.html
 - איך להוזיל ביטוח רכב? | יובל ויינזוף: https://vainzof.co.il/how-to-lower-car-insurance.html
-- איך לבקש מקרן הפנסיה הפחתה בדמי הניהול + איך להוריד דמי ניהול פנסיה: https://vainzof.co.il/how-to-lower-pension-fees
 - איך לחסוך בביטוח בלי לפגוע בכיסוי חשוב: https://vainzof.co.il/how-to-save-on-insurance.html
 - ביטוח אובדן הכנסות: מה בודקים לפני רכישה: https://vainzof.co.il/loss-of-income.html
 - בדיקת תיק ביטוח מקצועית - מדריך מלא: https://vainzof.co.il/insurance-review
@@ -130,7 +127,6 @@
 - לקחתם משכנתא? מה לבדוק בביטוח ובפנסיה: https://vainzof.co.il/mortgage-life-checklist.html
 - ביטוח משכנתא אונליין: השוואה מהירה ונכונה: https://vainzof.co.il/online-mortgage-insurance.html
 - איך עושים סדר בביטוחים - מדריך מקצועי: https://vainzof.co.il/insurance-review/
-- דמי ניהול בפנסיה - הסבר מלא וסכומים: https://vainzof.co.il/pension-management-fees-explained
 - קריאת דוח הפנסיה השנתי - מדריך מעשי: https://vainzof.co.il/pension-report-guide.html
 - הכנה לפגישה שנתית על פנסיה וביטוחים: https://vainzof.co.il/preparing-annual-insurance-review.html
 - כמה עולה ביטוח בריאות פרטי? מדריך: https://vainzof.co.il/health-insurance.html
@@ -184,3 +180,5 @@
 - המקרה של ביטוח ישיר: איך כפל ביטוח משפיע על תביעה ומה כדאי לבדוק: https://vainzof.co.il/double-insurance-claim-check.html
 - רעידת האדמה באילת: מה ביטוח הדירה מכסה ומה חשוב לבדוק בפוליסה: https://vainzof.co.il/eilat-earthquake-home-insurance-coverage.html
 - איך להכין מסמכים לפני הגשת תביעת ביטוח: https://vainzof.co.il/insurance-claim-documents-checklist.html
+- ביטוח בתים משותפים השוואת מחירים 2027 | ביטוח ועד בית: https://vainzof.co.il/building-committee-insurance.html
+- Страхование ваад байт 2027: сравнение предложений | Многоквартирный дом: https://vainzof.co.il/ru/strahovanie-doma-vaad-bait.html
