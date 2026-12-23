@@ -33,7 +33,7 @@ jobs:
         run: python3 -m unittest discover -s scripts/tests -p test_index_sync.py
 
       - name: Run sync
-        run: python scripts/sync_indexes.py
+        run: python scripts/sync_indexes.py --no-git
 
       - name: Review and push changes
         env:
@@ -49,7 +49,15 @@ jobs:
             exit 0
           fi
 
-          python scripts/review_staged_changes.py
+          # sitemap.xml/llms.txt are deterministic script output already
+          # covered by the unit tests above, so they skip the AI review.
+          # Any other changed file still goes through the full review.
+          if git diff --cached --name-only | grep -qvE '^(sitemap\.xml|llms\.txt)$'; then
+            python scripts/review_staged_changes.py
+          else
+            echo "Only sitemap.xml/llms.txt changed; skipping AI review."
+          fi
+
           git commit -m "chore: auto-sync sitemap and llms.txt"
           # Fail if main moved. A rebase would change the reviewed context.
           git push origin HEAD:main
