@@ -25,9 +25,7 @@ The site focuses on practical, plain-language guides for:
 - Pension fees guide: https://vainzof.co.il/pension-fees-guide.html
 - Duplicate insurance guide: https://vainzof.co.il/insurance-double-coverage.html
 - Family finance checklist: https://vainzof.co.il/financial-checklist-family.html
-- Emergency fund guide: https://vainzof.co.il/family-emergency-fund.html
-- Loss of income guide: https://vainzof.co.il/loss-of-income-guide.html
-- Health basket guide: https://vainzof.co.il/health-basket-2026-guide.html
+- Loss of income guide: https://vainzof.co.il/loss-of-income.html
 - Pension report guide: https://vainzof.co.il/pension-report-guide.html
 
 ## Usage notes
